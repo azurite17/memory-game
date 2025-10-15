@@ -47,7 +47,7 @@ The following **additional** features are implemented:
 
 Here's a walkthrough of implemented app features:
 
-[!(https://img.youtube.com/vi/Jf0-6zuzj8s/maxresdefault.jpg)](https://youtube.com/shorts/Jf0-6zuzj8s)
+[![Watch the video](https://img.youtube.com/vi/Jf0-6zuzj8s/maxresdefault.jpg)](https://youtube.com/shorts/Jf0-6zuzj8s)
 
 ## Notes
 
