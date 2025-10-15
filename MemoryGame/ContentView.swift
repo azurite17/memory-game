@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct ContentView: View {
-    // MARK: - Card Model
+    // Card Model
     struct Card: Identifiable, Equatable {
         let id: Int
         let emoji: String
@@ -16,7 +16,7 @@ struct ContentView: View {
         var isMatched: Bool = false
     }
 
-    // MARK: - Game State
+    // Game State
     @State private var cards: [Card] = []
     @State private var firstSelectedIndex: Int? = nil
     @State private var isProcessingSelection: Bool = false
@@ -31,7 +31,7 @@ struct ContentView: View {
 
     var body: some View {
         ZStack {
-            // Pastel gradient background
+            //background
             LinearGradient(colors: [Color(red: 1.00, green: 0.95, blue: 0.98),
                                     Color(red: 1.00, green: 0.92, blue: 0.96)],
                            startPoint: .topLeading,
@@ -60,7 +60,7 @@ struct ContentView: View {
                 }
             }
 
-            // Stretch: Picker to choose number of pairs
+            // Picker to choose number of pairs
             HStack(spacing: 12) {
                 Text("Pairs:")
                 Picker("Number of pairs", selection: $numberOfPairs) {
@@ -76,7 +76,7 @@ struct ContentView: View {
                 Spacer()
             }
 
-            // Grid of cards in a scroll view (another stretch hint)
+            // Grid of cards in a scroll view
             ScrollView {
                 let columns = Array(repeating: GridItem(.flexible(), spacing: 10), count: 4)
                 LazyVGrid(columns: columns, spacing: 10) {
@@ -98,7 +98,7 @@ struct ContentView: View {
         }
     }
 
-    // MARK: - Intent
+    // Intent
     private func resetGame() {
         firstSelectedIndex = nil
         isProcessingSelection = false
@@ -156,7 +156,7 @@ struct ContentView: View {
     ContentView()
 }
 
-// MARK: - Card View
+// Card View
 private struct CardView: View {
     let card: ContentView.Card
 
@@ -164,7 +164,6 @@ private struct CardView: View {
         ZStack {
             // Back of card
             if !card.isFaceUp {
-                // Pastel pink back with subtle pattern
                 RoundedRectangle(cornerRadius: 12)
                     .fill(Color(red: 1.00, green: 0.92, blue: 0.96))
                 RoundedRectangle(cornerRadius: 12)
